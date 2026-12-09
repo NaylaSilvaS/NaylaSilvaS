@@ -79,7 +79,7 @@ para o desenvolvimento da empresa em que atuarei.
     <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=001F54">
   </a>
 
-  <a href="mailto:nayla.ssantos000@gmail.com" target="_blank">
+  <a href="mailto:nayla.ssantos000@gmail.com/" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=001F54">
   </a>
 
